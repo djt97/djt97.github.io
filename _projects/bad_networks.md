@@ -3,7 +3,7 @@ layout: page
 title: Bad Networks
 description: >
   How did we get stuck in the social media trap?
-  With <a href="https://robertakerlof.com/" rel="noopener">Robert Akerlof</a> and
+  With <a href="https://www.robertakerlof.com/" rel="noopener">Robert Akerlof</a> and
   <a href="https://richardholden.org/" rel="noopener">Richard Holden</a>.
   <br><br>
   <i>Journal of Public Economics</i>, Volume 254 (Feb 2026), 105574.
