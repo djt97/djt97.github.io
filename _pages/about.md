@@ -33,13 +33,13 @@ home:
       url: /assets/pdf/Bad_Networks_JPubE.pdf
     - title: Targeted Persuasion
       status: "American Economic Journal: Microeconomics (forthcoming)"
-      url: /assets/pdf/Targeted_Persuasion_Aug_2026.pdf
+      url: /assets/pdf/Targeted_Persuasion_Latest.pdf
     - title: Strategic Influence
-      status: R&R, Econometrica (2nd round)
-      url: /assets/pdf/Strategic_Influence_July_2026.pdf
+      status: R&R, Econometrica (3rd round)
+      url: /assets/pdf/Strategic_Influence_Latest.pdf
     - title: Controlling Complex Contagions
       status: Working paper
-      url: /assets/pdf/Controlling_Complex_Contagions_Sep_2026.pdf
+      url: /assets/pdf/Controlling_Complex_Contagions_Latest.pdf
     - title: Ghostwriter for Anki
       status: Research tool
       url: /ghostwriter-for-anki/

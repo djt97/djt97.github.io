@@ -6,4 +6,4 @@ inline: true # true if you just want inline
 related_posts: false
 ---
 
-**_Revised Paper_** : Check out our latest revision of [Targeted Persuasion](/assets/pdf/Targeted_Persuasion_2026.pdf)!
+**_Revised Paper_** : Check out our latest revision of [Targeted Persuasion](/assets/pdf/Targeted_Persuasion_Latest.pdf)!

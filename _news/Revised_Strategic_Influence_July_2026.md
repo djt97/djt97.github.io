@@ -6,4 +6,4 @@ inline: true # true if you just want inline
 related_posts: false
 ---
 
-**_Revised Paper_** : We've released a new revision of [Strategic Influence](/assets/pdf/Strategic_Influence_July_2026.pdf).
+**_Revised Paper_** : We've released a new revision of [Strategic Influence](/assets/pdf/Strategic_Influence_Latest.pdf).
